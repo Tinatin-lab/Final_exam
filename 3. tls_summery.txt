@@ -1,0 +1,10 @@
+TLS (Transport Layer Security) provides **confidentiality** and **integrity** using a combination of encryption and cryptographic checks:
+
+1. **Confidentiality:** TLS encrypts the data transmitted between client and server using symmetric encryption (like AES). This ensures that even if an attacker intercepts the traffic, they cannot read the content without the session key.
+
+2. **Integrity:** TLS uses **Message Authentication Codes (MACs)** or **Authenticated Encryption (AEAD)** to detect any tampering of the data. If a message is altered during transmission, the recipient will notice, and the connection can be terminated.
+
+Additionally, TLS uses asymmetric encryption during the handshake to securely exchange keys and establish a trusted session.
+
+If you want, I can also draw a **simple diagram showing how TLS protects data in transit**.
+

@@ -1,0 +1,28 @@
+### Signature Verification Explanation
+
+In this simulation, Alice signs the message using her private key, which creates a digital signature unique to both the content of the message and her private key. This ensures that only Alice, the legitimate sender, could have produced this signature. The signature binds Alice's identity to the message, providing a way for the recipient to authenticate the sender.
+
+When Bob receives the message, he first decrypts it using his private key. He then verifies the signature using Alice's public key (public.asc). The verification process mathematically checks that the signature corresponds to the message content and Alice's public key.
+
+If the verification is successful, it confirms two critical security properties:
+
+1. **Authenticity** – The message was indeed sent by Alice, because only her private key could have generated a valid signature corresponding to the message content.
+2. **Integrity** – The message has not been altered in transit, because even a single change in the message would cause the signature verification to fail.
+
+A typical GPG output for a successful verification might be:
+
+```
+gpg: Signature made ... using RSA key ID XXXXXXXX
+gpg: Good signature from "Alice <t.samkharadze2025@sangu.edu.ge>"
+```
+
+This provides clear evidence that the message is authentic, unmodified, and was sent by Alice. Therefore, the signature validates Alice as the true sender and ensures that the message integrity is intact.
+
+
+
+gpg: encrypted with rsa2048 key, ID 5778E130F3AEB91D, created 2025-11-22
+      "Bob <chincharauliguka@gmail.com>"
+gpg: Signature made Sat Nov 22 15:18:08 2025 +04
+gpg:                using RSA key 61308D79518BE393CBF18531F1C780ED4F994873
+gpg: Good signature from "Alice <t.samkharadze2025@sangu.edu.ge>" [ultimate]
+
